@@ -1,13 +1,13 @@
 """The 2024 TODO Alibi: one line, at most 200 characters.
 
-Status-report alibi: the migration count is the checkout.
+Scheduler alibi: a one-minute decline, every Monday.
 """
 
 import os
 
 ENTRY = (
-    "Status: TODO moved from 2024 backlog to 2025 backlog to 2026 backlog; "
-    "0 lines fixed, 3 migrations completed, velocity excellent."
+    "I marked it 'later' and our scheduler took me literally: it reassigns "
+    "it to me every Monday at 9:00 and I decline at 9:01."
 )
 
 

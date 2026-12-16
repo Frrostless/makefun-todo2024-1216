@@ -1,13 +1,13 @@
 """The 2024 TODO Alibi: one line, at most 200 characters.
 
-Witness alibi: Dave promised next sprint, then left.
+Literal-obedience alibi: one instruction kept, 400 ignored.
 """
 
 import os
 
 ENTRY = (
-    "Dave reviewed it in 2024 and wrote 'ship it, we'll fix it next sprint'; "
-    "Dave left, next sprint is now a recurring meeting with no Dave."
+    "My manager said 'just leave a TODO' in 2024; I have obeyed that one "
+    "instruction perfectly for 2 years and ignored 400 since."
 )
 
 

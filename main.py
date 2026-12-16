@@ -1,13 +1,13 @@
 """The 2024 TODO Alibi: one line, at most 200 characters.
 
-Scheduler alibi: a one-minute decline, every Monday.
+Witness alibi: Dave promised next sprint, then left.
 """
 
 import os
 
 ENTRY = (
-    "I marked it 'later' and our scheduler took me literally: it reassigns "
-    "it to me every Monday at 9:00 and I decline at 9:01."
+    "Dave reviewed it in 2024 and wrote 'ship it, we'll fix it next sprint'; "
+    "Dave left, next sprint is now a recurring meeting with no Dave."
 )
 
 

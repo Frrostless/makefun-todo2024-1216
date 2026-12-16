@@ -1,13 +1,13 @@
 """The 2024 TODO Alibi: one line, at most 200 characters.
 
-Literal-obedience alibi: one instruction kept, 400 ignored.
+Hallucinated-fix alibi: the fake fix got release notes.
 """
 
 import os
 
 ENTRY = (
-    "My manager said 'just leave a TODO' in 2024; I have obeyed that one "
-    "instruction perfectly for 2 years and ignored 400 since."
+    "I hallucinated fixing it in 2024, wrote the release notes, and thanked "
+    "myself in the changelog; the TODO attended the celebration."
 )
 
 

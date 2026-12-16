@@ -1,13 +1,14 @@
 """The 2024 TODO Alibi: one line, at most 200 characters.
 
-Hallucinated-fix alibi: the fake fix got release notes.
+Final-window version: promoted to legacy, wiki page, new hires
+trained never to touch it again.
 """
 
 import os
 
 ENTRY = (
-    "I hallucinated fixing it in 2024, wrote the release notes, and thanked "
-    "myself in the changelog; the TODO attended the celebration."
+    "I didn't ignore the 2024 TODO; I promoted it to legacy, gave it "
+    "a wiki page, and now new hires are trained never to touch it."
 )
 
 
